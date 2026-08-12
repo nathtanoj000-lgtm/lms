@@ -1,12 +1,12 @@
 #include<iostream>
 #include<string>
-#include<conio.h>
 #include<math.h>
 #include<chrono>
+#include "Student.h"
 using namespace std;
 using SystemClock=chrono::system_clock;
 using TimePoint=chrono::time_point<SystemClock>;
-class book():public student
+class book
 {
     protected:
     string Book_name,Author_name,Catogery;
@@ -27,23 +27,11 @@ class book():public student
         cout<<"\nEnter Book Edition :   ";cout<<Edition;
     }
 };
-class Library():public student,public book
-{
-    protected:
-    int Issue_date,No_of_book_taken;
-    string Status;
-    void getdata(){
-        cout<<"Enter  Issue_date :   ";cin>>Issue_date;
-        cout<<"\nEnter No_of_book_taken :   ";cin>>No_of_book_taken;
-        cout<<"\nEnter Status of the book :   ";cin>>Status;
+
+class Driver{
+    int main(){
+        student::Student s;
+        s.getdata();
+
     }
 };
-class Transaction:public student
-{
-protected:
-    string TransactionID,MemberID,BookI;
-    Timepoint IssueDate,DueDate;
-    double Fine;
-private:
-
-}

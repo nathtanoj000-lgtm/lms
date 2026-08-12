@@ -1,6 +1,7 @@
 #include<iostream>
 #include<string>
 using namespace std;
+namespace student{
 class Student
 {
     protected:
@@ -24,4 +25,4 @@ class Student
         cout<<"\nEnter Roll no of the student :   ";cout<<Roll_no;
         cout<<"\nEnter Contact no of the student :   ";cout<<Contact_no;
     }
-};
+};}
